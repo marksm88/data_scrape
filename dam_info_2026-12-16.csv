@@ -1,0 +1,10 @@
+Dam Name,Observation Date,Reservoir Water Level (RWL) (m),Water Level Deviation - Hr,Water Level Deviation - Amount,Normal High Water Level (NHWL) (m),Deviation from NHWL (m),Rule Curve Elevation (m),Deviation from Rule Curve (m),Gates,Meters,Inflow,Outflow
+Angat,2026-12-16,212.86,24,-0.02,212.00,0.86,206.53,6.33,,,,
+Ipo,2026-12-16,100.34,24,0.15,101.10,-0.76,0.00,0.00,,,,
+La Mesa,2026-12-16,79.39,24,-0.02,80.15,-0.76,0.00,0.00,,,,
+Ambuklao,2026-12-16,748.43,24,-0.07,752.00,-3.57,752.00,-3.57,,,,
+Binga,2026-12-16,571.37,24,-0.45,575.00,-3.63,574.48,-3.11,,,,
+San Roque,2026-12-16,273.81,24,-0.24,280.00,-6.19,275.84,-2.03,,,,
+Pantabangan,2026-12-16,210.60,24,-0.06,221.00,-10.40,219.28,-8.68,,,,
+Magat Dam,2026-12-16,184.84,24,-0.12,193.00,-8.16,192.54,-7.70,,,,
+Caliraya,2026-12-16,286.68,24,0.21,0.00,0.00,0.00,0.00,,,,
